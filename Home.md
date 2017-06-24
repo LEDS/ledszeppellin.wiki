@@ -10,7 +10,7 @@
 * 2 Travis
 * 3 PASS
   * 3.1 OpenShift
-  * 3.2 Heroku
+  * [https://github.com/LEDS/ledszeppellin/wiki/3.2-Heroku](3.2 Heroku)
 * 4 GitHub
 * 5 Sonnar
 * 6 Slack
