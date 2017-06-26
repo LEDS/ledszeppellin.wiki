@@ -11,7 +11,7 @@ O **LedsZeppellin** é o nome dado ao conjunto de ferramentas, ou solução caso
     Repositório de códigos: GitHub
     Framework de Behavior Driven Development: Behave
     Serviço de Integração Contínua: Travis
-    Serviço de Deploy de aplicação: OpenShift
+    Serviço de Deploy de aplicação: OpenShift ou Heroku
     Serviço de Controle de Versão: Github (
     Serviço de Qualidade de Código: Sonnar
     Serviçõ de Comunicação: Slack
